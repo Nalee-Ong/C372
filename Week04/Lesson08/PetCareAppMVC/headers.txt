@@ -1,0 +1,11 @@
+HTTP/1.1 302 Found
+X-Powered-By: Express
+Location: /journals
+Vary: Accept
+Content-Type: text/plain; charset=utf-8
+Content-Length: 31
+Set-Cookie: connect.sid=s%3AmoWFaZkP4EQckLV4-RBa5hJ3G11-Fx6g.a7v9m87piTqzrEjjdQ9bW8rXYQBQWkexP1PXWtKkE5s; Path=/; HttpOnly
+Date: Thu, 12 Nov 2026 03:09:58 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
